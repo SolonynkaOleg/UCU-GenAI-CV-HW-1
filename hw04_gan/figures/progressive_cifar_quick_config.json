@@ -1,0 +1,61 @@
+{
+  "dataset": "cifar10",
+  "profile": "quick",
+  "data": {
+    "seed": 42,
+    "synthetic": false,
+    "validation_size": 5000,
+    "train_limit": 1024,
+    "validation_limit": 128,
+    "test_limit": 128,
+    "synthetic_train_size": 32,
+    "synthetic_eval_size": 16,
+    "download": false,
+    "archive_url": null
+  },
+  "training": {
+    "latent_dim": 32,
+    "channels": [
+      32,
+      32,
+      16,
+      8
+    ],
+    "batch_sizes": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "fade_steps": [
+      0,
+      10,
+      10,
+      10
+    ],
+    "stabilization_steps": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "learning_rate": 0.001,
+    "beta1": 0.0,
+    "beta2": 0.99,
+    "gradient_penalty_weight": 10.0,
+    "drift_weight": 0.001,
+    "critic_steps": 1,
+    "minibatch_std_group": 4,
+    "seed": 42,
+    "fixed_sample_count": 16,
+    "evaluation_samples": 32,
+    "evaluation_max_batches": 4,
+    "checkpoint_every": 100
+  },
+  "split_sizes": {
+    "train": 1024,
+    "validation": 128,
+    "test": 128
+  },
+  "quality_status": "Inspect generations; completion of schedule alone does not establish convergence"
+}

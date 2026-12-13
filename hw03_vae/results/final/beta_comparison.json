@@ -1,0 +1,98 @@
+[
+  {
+    "dataset": "mnist",
+    "beta": 1.0,
+    "best_epoch": 10,
+    "test": {
+      "objective_nats": 98.55074461601257,
+      "negative_elbo_nats": 98.55074461601257,
+      "reconstruction_nll_nats": 73.92826703569415,
+      "kl_nats": 24.62247758426666,
+      "elbo_nats": -98.55074461601257,
+      "negative_elbo_bits_per_pixel": 0.18135034506815823,
+      "examples": 10000,
+      "validation_probe_mean": 0.1302899271249771
+    },
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/mnist_vae_beta1"
+  },
+  {
+    "dataset": "fashion_mnist",
+    "beta": 1.0,
+    "best_epoch": 10,
+    "test": {
+      "objective_nats": 241.61777037323,
+      "negative_elbo_nats": 241.61777037323,
+      "reconstruction_nll_nats": 224.86535337661743,
+      "kl_nats": 16.75241704931259,
+      "elbo_nats": -241.61777037323,
+      "negative_elbo_bits_per_pixel": 0.4446183151889123,
+      "examples": 10000,
+      "validation_probe_mean": 0.28562435507774353
+    },
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/fashion_mnist_vae_beta1"
+  },
+  {
+    "dataset": "mnist",
+    "beta": 0.5,
+    "best_epoch": 10,
+    "test": {
+      "objective_nats": 85.42759782463074,
+      "negative_elbo_nats": 101.57201351943971,
+      "reconstruction_nll_nats": 69.2831821277809,
+      "kl_nats": 32.28883139438629,
+      "elbo_nats": -101.57201351943971,
+      "negative_elbo_bits_per_pixel": 0.1869100002520439,
+      "examples": 10000,
+      "validation_probe_mean": 0.12975911796092987
+    },
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/mnist_vae_beta0.5"
+  },
+  {
+    "dataset": "mnist",
+    "beta": 4.0,
+    "best_epoch": 10,
+    "test": {
+      "objective_nats": 145.12730508132933,
+      "negative_elbo_nats": 114.94984683795933,
+      "reconstruction_nll_nats": 104.89069401576998,
+      "kl_nats": 10.059152765274048,
+      "elbo_nats": -114.94984683795933,
+      "negative_elbo_bits_per_pixel": 0.21152751783682375,
+      "examples": 10000,
+      "validation_probe_mean": 0.12859761714935303
+    },
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/mnist_vae_beta4"
+  },
+  {
+    "dataset": "fashion_mnist",
+    "beta": 0.5,
+    "best_epoch": 10,
+    "test": {
+      "objective_nats": 231.30641036499023,
+      "negative_elbo_nats": 243.79376692504889,
+      "reconstruction_nll_nats": 218.8190535884094,
+      "kl_nats": 24.974713362503053,
+      "elbo_nats": -243.79376692504889,
+      "negative_elbo_bits_per_pixel": 0.4486225236510304,
+      "examples": 10000,
+      "validation_probe_mean": 0.2852186858654022
+    },
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/fashion_mnist_vae_beta0.5"
+  },
+  {
+    "dataset": "fashion_mnist",
+    "beta": 4.0,
+    "best_epoch": 10,
+    "test": {
+      "objective_nats": 272.3554182389832,
+      "negative_elbo_nats": 251.5697322822571,
+      "reconstruction_nll_nats": 244.64117023162842,
+      "kl_nats": 6.92856198925972,
+      "elbo_nats": -251.5697322822571,
+      "negative_elbo_bits_per_pixel": 0.46293163928747,
+      "examples": 10000,
+      "validation_probe_mean": 0.2868047058582306
+    },
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/fashion_mnist_vae_beta4"
+  }
+]

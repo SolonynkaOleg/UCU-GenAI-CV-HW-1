@@ -1,0 +1,19 @@
+{
+  "latent_dim": 96,
+  "hidden_channels": 48,
+  "conditional": true,
+  "patch": false,
+  "feature_matching_weight": 10.0,
+  "epochs": 25,
+  "learning_rate": 0.0002,
+  "beta1": 0.0,
+  "beta2": 0.9,
+  "seed": 42,
+  "num_classes": 10,
+  "max_steps_per_epoch": null,
+  "evaluation_max_batches": null,
+  "evaluation_samples": 64,
+  "fixed_sample_count": 40,
+  "sample_every": 5,
+  "checkpoint_every": 10
+}

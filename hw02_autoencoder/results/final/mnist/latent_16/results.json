@@ -1,0 +1,17 @@
+{
+  "dataset": "mnist",
+  "latent_dim": 16,
+  "input_dimensions": 784,
+  "dimension_reduction_ratio": 49.0,
+  "parameters": 170193,
+  "initial_validation_mse": 0.09468892920120106,
+  "validation_mse": 0.014984837928031671,
+  "best_epoch": 10,
+  "test_mse": 0.014322400974557642,
+  "test_squared_error_per_image": 11.22876236405319,
+  "test_images": 10000,
+  "run_dir": "/content/drive/MyDrive/CV-1-results/hw02_autoencoder_fast/20261211T183842_400018Z/mnist/latent_16",
+  "seconds": 278.6341409019999,
+  "zero_validation_mse": 0.11170640031659705,
+  "validation_reconstruction_mean": 0.13286730647087097
+}

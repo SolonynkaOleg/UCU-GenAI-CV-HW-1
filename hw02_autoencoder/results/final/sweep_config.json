@@ -1,0 +1,26 @@
+{
+  "datasets": [
+    "mnist",
+    "fashion_mnist"
+  ],
+  "latent_sizes": [
+    2,
+    16,
+    64
+  ],
+  "config": {
+    "latent_dim": 16,
+    "base_channels": 32,
+    "epochs": 10,
+    "batch_size": 256,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0,
+    "seed": 42,
+    "validation_size": 5000,
+    "num_workers": 0,
+    "limit_train": null,
+    "limit_validation": null,
+    "limit_test": null
+  },
+  "optimized_notebook": true
+}

@@ -1,0 +1,66 @@
+{
+  "profile": "full",
+  "dataset": "cifar10",
+  "data": {
+    "seed": 42,
+    "synthetic": false,
+    "validation_size": 5000,
+    "train_limit": null,
+    "validation_limit": null,
+    "test_limit": null,
+    "synthetic_train_size": 32,
+    "synthetic_eval_size": 16,
+    "download": true,
+    "archive_url": "https://huggingface.co/datasets/MIT-OL-AI-D/cifar-10-python/resolve/main/cifar-10-python.tar.gz"
+  },
+  "training": {
+    "latent_dim": 64,
+    "channels": [
+      128,
+      128,
+      64,
+      32
+    ],
+    "batch_sizes": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "fade_steps": [
+      0,
+      500,
+      500,
+      500
+    ],
+    "stabilization_steps": [
+      500,
+      1000,
+      1500,
+      5500
+    ],
+    "learning_rate": 0.001,
+    "beta1": 0.0,
+    "beta2": 0.99,
+    "gradient_penalty_weight": 10.0,
+    "drift_weight": 0.001,
+    "critic_steps": 1,
+    "minibatch_std_group": 4,
+    "seed": 42,
+    "fixed_sample_count": 16,
+    "evaluation_samples": 32,
+    "evaluation_max_batches": 8,
+    "checkpoint_every": 200
+  },
+  "split_sizes": {
+    "train": 45000,
+    "validation": 5000,
+    "test": 10000
+  },
+  "optimization": {
+    "precision": "float32",
+    "cpu_tensor_cache": true,
+    "device": "cuda"
+  },
+  "quality_status": "Short growth schedule; completion does not establish image quality"
+}

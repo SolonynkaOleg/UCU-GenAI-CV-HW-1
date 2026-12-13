@@ -1,0 +1,30 @@
+{
+  "synthetic": false,
+  "profile": "quick",
+  "next_index": 110,
+  "total_updates": 110,
+  "completed": true,
+  "last_point": {
+    "update": 110,
+    "stage": 3,
+    "resolution": 32,
+    "phase": "stabilize",
+    "phase_step": 20,
+    "stage_update": 29,
+    "alpha": 1.0
+  },
+  "next_point": null,
+  "checkpoint_path": "outputs/progressive_cifar_validation/quick/checkpoint_latest.pt",
+  "test_metrics": {
+    "examples": 64,
+    "reference_examples": 32,
+    "real_score": -15.146943807601929,
+    "fake_score": -28.076941967010498,
+    "critic_gap": 12.92999815940857,
+    "raw_generated_mean": 0.1557082235813141,
+    "raw_generated_std": 0.6270119547843933,
+    "out_of_range_fraction": 0.02475992776453495,
+    "pairwise_l1": 0.07974280416965485,
+    "nearest_reference_l1": 0.2895052433013916
+  }
+}

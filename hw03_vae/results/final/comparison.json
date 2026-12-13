@@ -1,0 +1,46 @@
+[
+  {
+    "dataset": "mnist",
+    "model": "VAE",
+    "beta": 1.0,
+    "parameters": 1688289,
+    "best_epoch": 10,
+    "test_negative_elbo_nats": 98.55074461601257,
+    "test_reconstruction_nll_nats": 73.92826703569415,
+    "test_kl_nats": 24.62247758426666,
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/mnist_vae_beta1"
+  },
+  {
+    "dataset": "mnist",
+    "model": "flow-VAE",
+    "beta": 1.0,
+    "parameters": 1910625,
+    "best_epoch": 10,
+    "test_negative_elbo_nats": 96.79292111320494,
+    "test_reconstruction_nll_nats": 73.11093127805712,
+    "test_kl_nats": 23.68198984867096,
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/mnist_flow_vae_beta1"
+  },
+  {
+    "dataset": "fashion_mnist",
+    "model": "VAE",
+    "beta": 1.0,
+    "parameters": 1688289,
+    "best_epoch": 10,
+    "test_negative_elbo_nats": 241.61777037323,
+    "test_reconstruction_nll_nats": 224.86535337661743,
+    "test_kl_nats": 16.75241704931259,
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/fashion_mnist_vae_beta1"
+  },
+  {
+    "dataset": "fashion_mnist",
+    "model": "flow-VAE",
+    "beta": 1.0,
+    "parameters": 1910625,
+    "best_epoch": 10,
+    "test_negative_elbo_nats": 240.3790231036377,
+    "test_reconstruction_nll_nats": 224.23248470298765,
+    "test_kl_nats": 16.146538454151155,
+    "run_dir": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z/fashion_mnist_flow_vae_beta1"
+  }
+]

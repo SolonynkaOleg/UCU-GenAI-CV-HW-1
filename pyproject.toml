@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ucu-generative-cv-homework"
+version = "0.1.0"
+description = "Generative modelling homework: RealNVP, autoencoders, VAE, GAN and CIFAR-10 ProGAN"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+    "matplotlib",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+notebook = ["ipykernel", "nbformat"]
+test = ["ipykernel", "nbformat", "nbclient"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["common*", "hw01_realnvp*", "hw02_autoencoder*", "hw03_vae*", "hw04_gan*"]

@@ -1,0 +1,17 @@
+{
+  "dataset": "fashion_mnist",
+  "latent_dim": 2,
+  "input_dimensions": 784,
+  "dimension_reduction_ratio": 392.0,
+  "parameters": 82371,
+  "initial_validation_mse": 0.1252750295333969,
+  "validation_mse": 0.03507130973899077,
+  "best_epoch": 10,
+  "test_mse": 0.03494449646582184,
+  "test_squared_error_per_image": 27.39648522920432,
+  "test_images": 10000,
+  "run_dir": "/content/drive/MyDrive/CV-1-results/hw02_autoencoder_fast/20261211T183842_400018Z/fashion_mnist/latent_2",
+  "seconds": 276.11258568200014,
+  "zero_validation_mse": 0.20799031712345697,
+  "validation_reconstruction_mean": 0.28595948219299316
+}

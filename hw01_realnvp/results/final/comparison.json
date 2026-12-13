@@ -1,0 +1,34 @@
+[
+  {
+    "experiment": "quality",
+    "dataset": "mnist",
+    "synthetic": false,
+    "best_epoch": 39,
+    "best_validation_bpd": 1.1356439345091722,
+    "epochs": 40,
+    "test": {
+      "nll_nats": 614.089802709961,
+      "bpd": 1.130031011518039,
+      "examples": 10000,
+      "dequantization_samples": 4
+    },
+    "checkpoint": "best.pt",
+    "elapsed_seconds": 887.0607457020001
+  },
+  {
+    "experiment": "quality",
+    "dataset": "fashion_mnist",
+    "synthetic": false,
+    "best_epoch": 40,
+    "best_validation_bpd": 2.9714116882859245,
+    "epochs": 40,
+    "test": {
+      "nll_nats": 1619.5281382141113,
+      "bpd": 2.9802107316092274,
+      "examples": 10000,
+      "dequantization_samples": 4
+    },
+    "checkpoint": "best.pt",
+    "elapsed_seconds": 862.3952459500001
+  }
+]

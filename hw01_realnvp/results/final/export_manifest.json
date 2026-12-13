@@ -1,0 +1,173 @@
+{
+  "homework": "hw01_realnvp_fast",
+  "profile": "full",
+  "created_utc": "2026-12-11T21:20:02.396634+00:00",
+  "results_directory": "/content/drive/MyDrive/CV-1-results/hw01_realnvp_fast/full_20261211_205004_077146",
+  "include_checkpoints": true,
+  "python": "3.13.18",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0"
+  },
+  "file_count": 39,
+  "files": [
+    {
+      "path": "comparison.json",
+      "bytes": 795
+    },
+    {
+      "path": "fashion_mnist/quality/best.pt",
+      "bytes": 12948209
+    },
+    {
+      "path": "fashion_mnist/quality/config.json",
+      "bytes": 903
+    },
+    {
+      "path": "fashion_mnist/quality/curves.png",
+      "bytes": 43136
+    },
+    {
+      "path": "fashion_mnist/quality/history.json",
+      "bytes": 15229
+    },
+    {
+      "path": "fashion_mnist/quality/last.pt",
+      "bytes": 12948209
+    },
+    {
+      "path": "fashion_mnist/quality/samples_best.png",
+      "bytes": 113896
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_001.png",
+      "bytes": 123928
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_005.png",
+      "bytes": 121033
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_010.png",
+      "bytes": 114856
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_015.png",
+      "bytes": 116474
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_020.png",
+      "bytes": 112375
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_025.png",
+      "bytes": 113799
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_030.png",
+      "bytes": 113608
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_035.png",
+      "bytes": 113660
+    },
+    {
+      "path": "fashion_mnist/quality/samples_epoch_040.png",
+      "bytes": 112362
+    },
+    {
+      "path": "fashion_mnist/quality/samples_temperature_0.5.png",
+      "bytes": 96238
+    },
+    {
+      "path": "fashion_mnist/quality/samples_temperature_0.7.png",
+      "bytes": 103948
+    },
+    {
+      "path": "fashion_mnist/quality/samples_temperature_1.0.png",
+      "bytes": 112603
+    },
+    {
+      "path": "fashion_mnist/quality/summary.json",
+      "bytes": 368
+    },
+    {
+      "path": "mnist/quality/best.pt",
+      "bytes": 12948209
+    },
+    {
+      "path": "mnist/quality/config.json",
+      "bytes": 895
+    },
+    {
+      "path": "mnist/quality/curves.png",
+      "bytes": 45807
+    },
+    {
+      "path": "mnist/quality/history.json",
+      "bytes": 15159
+    },
+    {
+      "path": "mnist/quality/last.pt",
+      "bytes": 12948209
+    },
+    {
+      "path": "mnist/quality/samples_best.png",
+      "bytes": 63957
+    },
+    {
+      "path": "mnist/quality/samples_epoch_001.png",
+      "bytes": 60011
+    },
+    {
+      "path": "mnist/quality/samples_epoch_005.png",
+      "bytes": 73817
+    },
+    {
+      "path": "mnist/quality/samples_epoch_010.png",
+      "bytes": 59286
+    },
+    {
+      "path": "mnist/quality/samples_epoch_015.png",
+      "bytes": 60668
+    },
+    {
+      "path": "mnist/quality/samples_epoch_020.png",
+      "bytes": 66659
+    },
+    {
+      "path": "mnist/quality/samples_epoch_025.png",
+      "bytes": 62638
+    },
+    {
+      "path": "mnist/quality/samples_epoch_030.png",
+      "bytes": 61818
+    },
+    {
+      "path": "mnist/quality/samples_epoch_035.png",
+      "bytes": 61636
+    },
+    {
+      "path": "mnist/quality/samples_epoch_040.png",
+      "bytes": 63815
+    },
+    {
+      "path": "mnist/quality/samples_temperature_0.5.png",
+      "bytes": 51568
+    },
+    {
+      "path": "mnist/quality/samples_temperature_0.7.png",
+      "bytes": 55841
+    },
+    {
+      "path": "mnist/quality/samples_temperature_1.0.png",
+      "bytes": 63277
+    },
+    {
+      "path": "mnist/quality/summary.json",
+      "bytes": 357
+    }
+  ]
+}

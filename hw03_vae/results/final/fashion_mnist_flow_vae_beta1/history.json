@@ -1,0 +1,222 @@
+[
+  {
+    "epoch": 1,
+    "seconds": 2.487981004999938,
+    "train": {
+      "objective_nats": 323.3137026623813,
+      "negative_elbo_nats": 323.3137026623813,
+      "reconstruction_nll_nats": 310.15251399619365,
+      "kl_nats": 13.161188646281849,
+      "elbo_nats": -323.3137026623813,
+      "negative_elbo_bits_per_pixel": 0.594952902401105,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 266.06467806396483,
+      "negative_elbo_nats": 266.06467806396483,
+      "reconstruction_nll_nats": 251.16863016815185,
+      "kl_nats": 14.896047817230224,
+      "elbo_nats": -266.06467806396483,
+      "negative_elbo_bits_per_pixel": 0.4896048362227049,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 2,
+    "seconds": 2.287342943999988,
+    "train": {
+      "objective_nats": 259.08544961124767,
+      "negative_elbo_nats": 259.08544961124767,
+      "reconstruction_nll_nats": 244.49048774726174,
+      "kl_nats": 14.594961828942733,
+      "elbo_nats": -259.08544961124767,
+      "negative_elbo_bits_per_pixel": 0.476761853725299,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 254.13302668762208,
+      "negative_elbo_nats": 254.13302668762208,
+      "reconstruction_nll_nats": 239.70144117279054,
+      "kl_nats": 14.431585580444336,
+      "elbo_nats": -254.13302668762208,
+      "negative_elbo_bits_per_pixel": 0.46764854251063137,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 3,
+    "seconds": 2.5335697579999987,
+    "train": {
+      "objective_nats": 251.17825159801137,
+      "negative_elbo_nats": 251.17825159801137,
+      "reconstruction_nll_nats": 236.73959891468394,
+      "kl_nats": 14.438652697996659,
+      "elbo_nats": -251.17825159801137,
+      "negative_elbo_bits_per_pixel": 0.4622112473974635,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 249.11825099945068,
+      "negative_elbo_nats": 249.11825099945068,
+      "reconstruction_nll_nats": 234.48223354187013,
+      "kl_nats": 14.636017394065856,
+      "elbo_nats": -249.11825099945068,
+      "negative_elbo_bits_per_pixel": 0.4584204914691831,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 4,
+    "seconds": 2.8871457099999134,
+    "train": {
+      "objective_nats": 247.40076521426113,
+      "negative_elbo_nats": 247.40076521426113,
+      "reconstruction_nll_nats": 232.7471708924727,
+      "kl_nats": 14.653594307483326,
+      "elbo_nats": -247.40076521426113,
+      "negative_elbo_bits_per_pixel": 0.45526002179432307,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 246.79508862304687,
+      "negative_elbo_nats": 246.79508862304687,
+      "reconstruction_nll_nats": 232.07980784759522,
+      "kl_nats": 14.715280938911437,
+      "elbo_nats": -246.79508862304687,
+      "negative_elbo_bits_per_pixel": 0.45414547254109944,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 5,
+    "seconds": 2.2964584680000826,
+    "train": {
+      "objective_nats": 244.9762537008112,
+      "negative_elbo_nats": 244.9762537008112,
+      "reconstruction_nll_nats": 230.15129949750033,
+      "kl_nats": 14.824954185035011,
+      "elbo_nats": -244.9762537008112,
+      "negative_elbo_bits_per_pixel": 0.4507985029970879,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 244.08092369384767,
+      "negative_elbo_nats": 244.08092369384767,
+      "reconstruction_nll_nats": 229.0842004852295,
+      "kl_nats": 14.99672326927185,
+      "elbo_nats": -244.08092369384767,
+      "negative_elbo_bits_per_pixel": 0.44915094156723406,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 6,
+    "seconds": 2.288864676000003,
+    "train": {
+      "objective_nats": 243.2231121758201,
+      "negative_elbo_nats": 243.2231121758201,
+      "reconstruction_nll_nats": 228.2246017740423,
+      "kl_nats": 14.998510429694436,
+      "elbo_nats": -243.2231121758201,
+      "negative_elbo_bits_per_pixel": 0.4475724206194333,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 242.81435082244872,
+      "negative_elbo_nats": 242.81435082244872,
+      "reconstruction_nll_nats": 227.88174322662354,
+      "kl_nats": 14.932607663917542,
+      "elbo_nats": -242.81435082244872,
+      "negative_elbo_bits_per_pixel": 0.4468202293217089,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 7,
+    "seconds": 2.292313550000017,
+    "train": {
+      "objective_nats": 241.87985053891268,
+      "negative_elbo_nats": 241.87985053891268,
+      "reconstruction_nll_nats": 226.68308782348632,
+      "kl_nats": 15.19676272019473,
+      "elbo_nats": -241.87985053891268,
+      "negative_elbo_bits_per_pixel": 0.44510058783603695,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 241.59312587280274,
+      "negative_elbo_nats": 241.59312587280274,
+      "reconstruction_nll_nats": 226.22211529541016,
+      "kl_nats": 15.371010700798035,
+      "elbo_nats": -241.59312587280274,
+      "negative_elbo_bits_per_pixel": 0.44457296506320876,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 8,
+    "seconds": 2.258608126000013,
+    "train": {
+      "objective_nats": 240.84863043615167,
+      "negative_elbo_nats": 240.84863043615167,
+      "reconstruction_nll_nats": 225.4395632287459,
+      "kl_nats": 15.409067170264505,
+      "elbo_nats": -240.84863043615167,
+      "negative_elbo_bits_per_pixel": 0.4432029652233861,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 240.69371002349854,
+      "negative_elbo_nats": 240.69371002349854,
+      "reconstruction_nll_nats": 225.38084488067628,
+      "kl_nats": 15.312865158462525,
+      "elbo_nats": -240.69371002349854,
+      "negative_elbo_bits_per_pixel": 0.442917884979678,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 9,
+    "seconds": 2.9042252430000417,
+    "train": {
+      "objective_nats": 239.88971290879684,
+      "negative_elbo_nats": 239.88971290879684,
+      "reconstruction_nll_nats": 224.24462986207442,
+      "kl_nats": 15.645083034463362,
+      "elbo_nats": -239.88971290879684,
+      "negative_elbo_bits_per_pixel": 0.44143839180331423,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 239.96369793701172,
+      "negative_elbo_nats": 239.96369793701172,
+      "reconstruction_nll_nats": 224.10526682510377,
+      "kl_nats": 15.858431300544739,
+      "elbo_nats": -239.96369793701172,
+      "negative_elbo_bits_per_pixel": 0.4415745369988571,
+      "examples": 5000
+    }
+  },
+  {
+    "epoch": 10,
+    "seconds": 2.4877268019999974,
+    "train": {
+      "objective_nats": 239.05553098193081,
+      "negative_elbo_nats": 239.05553098193081,
+      "reconstruction_nll_nats": 223.1778589167508,
+      "kl_nats": 15.87767210405523,
+      "elbo_nats": -239.05553098193081,
+      "negative_elbo_bits_per_pixel": 0.439903353373354,
+      "examples": 55000
+    },
+    "validation": {
+      "objective_nats": 238.83545588378905,
+      "negative_elbo_nats": 238.83545588378905,
+      "reconstruction_nll_nats": 222.70092372055055,
+      "kl_nats": 16.13453208141327,
+      "elbo_nats": -238.83545588378905,
+      "negative_elbo_bits_per_pixel": 0.4394983772857108,
+      "examples": 5000
+    }
+  }
+]

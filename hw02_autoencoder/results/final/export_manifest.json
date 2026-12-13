@@ -1,0 +1,177 @@
+{
+  "homework": "hw02_autoencoder_fast",
+  "profile": "full",
+  "created_utc": "2026-12-11T19:08:10.387497+00:00",
+  "results_directory": "/content/drive/MyDrive/CV-1-results/hw02_autoencoder_fast/20261211T183842_400018Z",
+  "include_checkpoints": true,
+  "python": "3.13.18",
+  "packages": {
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0"
+  },
+  "file_count": 40,
+  "files": [
+    {
+      "path": "comparison.csv",
+      "bytes": 1896
+    },
+    {
+      "path": "comparison.json",
+      "bytes": 3878
+    },
+    {
+      "path": "fashion_mnist/latent_16/best.pt",
+      "bytes": 2055025
+    },
+    {
+      "path": "fashion_mnist/latent_16/config.json",
+      "bytes": 715
+    },
+    {
+      "path": "fashion_mnist/latent_16/history.json",
+      "bytes": 1490
+    },
+    {
+      "path": "fashion_mnist/latent_16/loss.png",
+      "bytes": 49285
+    },
+    {
+      "path": "fashion_mnist/latent_16/reconstructions.png",
+      "bytes": 41172
+    },
+    {
+      "path": "fashion_mnist/latent_16/results.json",
+      "bytes": 619
+    },
+    {
+      "path": "fashion_mnist/latent_2/best.pt",
+      "bytes": 1001329
+    },
+    {
+      "path": "fashion_mnist/latent_2/config.json",
+      "bytes": 714
+    },
+    {
+      "path": "fashion_mnist/latent_2/history.json",
+      "bytes": 1477
+    },
+    {
+      "path": "fashion_mnist/latent_2/loss.png",
+      "bytes": 48595
+    },
+    {
+      "path": "fashion_mnist/latent_2/reconstructions.png",
+      "bytes": 40791
+    },
+    {
+      "path": "fashion_mnist/latent_2/results.json",
+      "bytes": 617
+    },
+    {
+      "path": "fashion_mnist/latent_64/best.pt",
+      "bytes": 5668337
+    },
+    {
+      "path": "fashion_mnist/latent_64/config.json",
+      "bytes": 715
+    },
+    {
+      "path": "fashion_mnist/latent_64/history.json",
+      "bytes": 1495
+    },
+    {
+      "path": "fashion_mnist/latent_64/loss.png",
+      "bytes": 40701
+    },
+    {
+      "path": "fashion_mnist/latent_64/reconstructions.png",
+      "bytes": 41038
+    },
+    {
+      "path": "fashion_mnist/latent_64/results.json",
+      "bytes": 621
+    },
+    {
+      "path": "latent_size_vs_error.png",
+      "bytes": 52187
+    },
+    {
+      "path": "mnist/latent_16/best.pt",
+      "bytes": 2055025
+    },
+    {
+      "path": "mnist/latent_16/config.json",
+      "bytes": 708
+    },
+    {
+      "path": "mnist/latent_16/history.json",
+      "bytes": 1489
+    },
+    {
+      "path": "mnist/latent_16/loss.png",
+      "bytes": 43354
+    },
+    {
+      "path": "mnist/latent_16/reconstructions.png",
+      "bytes": 29429
+    },
+    {
+      "path": "mnist/latent_16/results.json",
+      "bytes": 605
+    },
+    {
+      "path": "mnist/latent_2/best.pt",
+      "bytes": 1001329
+    },
+    {
+      "path": "mnist/latent_2/config.json",
+      "bytes": 707
+    },
+    {
+      "path": "mnist/latent_2/history.json",
+      "bytes": 1474
+    },
+    {
+      "path": "mnist/latent_2/loss.png",
+      "bytes": 51062
+    },
+    {
+      "path": "mnist/latent_2/reconstructions.png",
+      "bytes": 31710
+    },
+    {
+      "path": "mnist/latent_2/results.json",
+      "bytes": 597
+    },
+    {
+      "path": "mnist/latent_64/best.pt",
+      "bytes": 5668273
+    },
+    {
+      "path": "mnist/latent_64/config.json",
+      "bytes": 708
+    },
+    {
+      "path": "mnist/latent_64/history.json",
+      "bytes": 1496
+    },
+    {
+      "path": "mnist/latent_64/loss.png",
+      "bytes": 40100
+    },
+    {
+      "path": "mnist/latent_64/reconstructions.png",
+      "bytes": 27616
+    },
+    {
+      "path": "mnist/latent_64/results.json",
+      "bytes": 601
+    },
+    {
+      "path": "sweep_config.json",
+      "bytes": 439
+    }
+  ]
+}

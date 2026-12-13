@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "profile": "smoke",
+  "next_index": 10,
+  "total_updates": 10,
+  "completed": true,
+  "last_point": {
+    "update": 10,
+    "stage": 3,
+    "resolution": 32,
+    "phase": "stabilize",
+    "phase_step": 1,
+    "stage_update": 2,
+    "alpha": 1.0
+  },
+  "next_point": null,
+  "test_metrics": {
+    "examples": 8,
+    "reference_examples": 8,
+    "real_score": 0.3333383947610855,
+    "fake_score": 0.9014034867286682,
+    "critic_gap": -0.5680650919675827,
+    "raw_generated_mean": 0.2909177541732788,
+    "raw_generated_std": 0.6782600283622742,
+    "out_of_range_fraction": 0.1925455778837204,
+    "pairwise_l1": 0.2400413304567337,
+    "nearest_reference_l1": 0.2934064269065857
+  }
+}

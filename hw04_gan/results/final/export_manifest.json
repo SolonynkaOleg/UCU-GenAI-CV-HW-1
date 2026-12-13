@@ -1,0 +1,689 @@
+{
+  "homework": "hw04_gan_fast",
+  "profile": "full",
+  "created_utc": "2026-12-11T21:51:49.121020+00:00",
+  "results_directory": "/content/drive/MyDrive/CV-1-results/hw04_gan_fast/20261211T212618_735027Z",
+  "include_checkpoints": true,
+  "python": "3.13.18",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0"
+  },
+  "file_count": 168,
+  "files": [
+    {
+      "path": "full/comparison.csv",
+      "bytes": 3083
+    },
+    {
+      "path": "full/comparison.json",
+      "bytes": 6381
+    },
+    {
+      "path": "full/fashion_mnist/conditional/checkpoint_epoch_010.pt",
+      "bytes": 12452975
+    },
+    {
+      "path": "full/fashion_mnist/conditional/checkpoint_epoch_020.pt",
+      "bytes": 12457711
+    },
+    {
+      "path": "full/fashion_mnist/conditional/checkpoint_latest.pt",
+      "bytes": 12460772
+    },
+    {
+      "path": "full/fashion_mnist/conditional/config.json",
+      "bytes": 401
+    },
+    {
+      "path": "full/fashion_mnist/conditional/diversity_diagnostics.json",
+      "bytes": 627
+    },
+    {
+      "path": "full/fashion_mnist/conditional/experiment.json",
+      "bytes": 1154
+    },
+    {
+      "path": "full/fashion_mnist/conditional/fresh_samples.png",
+      "bytes": 136118
+    },
+    {
+      "path": "full/fashion_mnist/conditional/history.json",
+      "bytes": 18827
+    },
+    {
+      "path": "full/fashion_mnist/conditional/loss_curves.png",
+      "bytes": 72029
+    },
+    {
+      "path": "full/fashion_mnist/conditional/samples_epoch_000.png",
+      "bytes": 79581
+    },
+    {
+      "path": "full/fashion_mnist/conditional/samples_epoch_005.png",
+      "bytes": 67097
+    },
+    {
+      "path": "full/fashion_mnist/conditional/samples_epoch_010.png",
+      "bytes": 65817
+    },
+    {
+      "path": "full/fashion_mnist/conditional/samples_epoch_015.png",
+      "bytes": 63845
+    },
+    {
+      "path": "full/fashion_mnist/conditional/samples_epoch_020.png",
+      "bytes": 65974
+    },
+    {
+      "path": "full/fashion_mnist/conditional/samples_epoch_025.png",
+      "bytes": 64344
+    },
+    {
+      "path": "full/fashion_mnist/conditional/test_metrics.json",
+      "bytes": 333
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/checkpoint_epoch_010.pt",
+      "bytes": 12452975
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/checkpoint_epoch_020.pt",
+      "bytes": 12457711
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/checkpoint_latest.pt",
+      "bytes": 12460772
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/config.json",
+      "bytes": 402
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/diversity_diagnostics.json",
+      "bytes": 626
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/experiment.json",
+      "bytes": 1158
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/fresh_samples.png",
+      "bytes": 135683
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/history.json",
+      "bytes": 19241
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/loss_curves.png",
+      "bytes": 70522
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/samples_epoch_000.png",
+      "bytes": 79581
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/samples_epoch_005.png",
+      "bytes": 66041
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/samples_epoch_010.png",
+      "bytes": 65356
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/samples_epoch_015.png",
+      "bytes": 64314
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/samples_epoch_020.png",
+      "bytes": 64300
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/samples_epoch_025.png",
+      "bytes": 62205
+    },
+    {
+      "path": "full/fashion_mnist/conditional_fm/test_metrics.json",
+      "bytes": 334
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/checkpoint_epoch_010.pt",
+      "bytes": 12378415
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/checkpoint_epoch_020.pt",
+      "bytes": 12383151
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/checkpoint_latest.pt",
+      "bytes": 12386212
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/config.json",
+      "bytes": 400
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/diversity_diagnostics.json",
+      "bytes": 630
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/experiment.json",
+      "bytes": 1159
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/fresh_samples.png",
+      "bytes": 139191
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/history.json",
+      "bytes": 18811
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/loss_curves.png",
+      "bytes": 66165
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/samples_epoch_000.png",
+      "bytes": 79237
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/samples_epoch_005.png",
+      "bytes": 69195
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/samples_epoch_010.png",
+      "bytes": 64263
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/samples_epoch_015.png",
+      "bytes": 64040
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/samples_epoch_020.png",
+      "bytes": 63946
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/samples_epoch_025.png",
+      "bytes": 63623
+    },
+    {
+      "path": "full/fashion_mnist/conditional_patch/test_metrics.json",
+      "bytes": 334
+    },
+    {
+      "path": "full/fashion_mnist/real_training_examples.png",
+      "bytes": 55316
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/checkpoint_epoch_010.pt",
+      "bytes": 7008479
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/checkpoint_epoch_020.pt",
+      "bytes": 7013215
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/checkpoint_latest.pt",
+      "bytes": 7016172
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/config.json",
+      "bytes": 402
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/diversity_diagnostics.json",
+      "bytes": 204
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/experiment.json",
+      "bytes": 1151
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/fresh_samples.png",
+      "bytes": 142425
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/history.json",
+      "bytes": 18797
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/loss_curves.png",
+      "bytes": 70743
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/samples_epoch_000.png",
+      "bytes": 79238
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/samples_epoch_005.png",
+      "bytes": 67370
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/samples_epoch_010.png",
+      "bytes": 66053
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/samples_epoch_015.png",
+      "bytes": 65954
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/samples_epoch_020.png",
+      "bytes": 67209
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/samples_epoch_025.png",
+      "bytes": 65429
+    },
+    {
+      "path": "full/fashion_mnist/vanilla/test_metrics.json",
+      "bytes": 334
+    },
+    {
+      "path": "full/mnist/conditional/checkpoint_epoch_010.pt",
+      "bytes": 12452975
+    },
+    {
+      "path": "full/mnist/conditional/checkpoint_epoch_020.pt",
+      "bytes": 12457711
+    },
+    {
+      "path": "full/mnist/conditional/checkpoint_latest.pt",
+      "bytes": 12460772
+    },
+    {
+      "path": "full/mnist/conditional/config.json",
+      "bytes": 401
+    },
+    {
+      "path": "full/mnist/conditional/diversity_diagnostics.json",
+      "bytes": 629
+    },
+    {
+      "path": "full/mnist/conditional/experiment.json",
+      "bytes": 1138
+    },
+    {
+      "path": "full/mnist/conditional/fresh_samples.png",
+      "bytes": 101201
+    },
+    {
+      "path": "full/mnist/conditional/history.json",
+      "bytes": 18835
+    },
+    {
+      "path": "full/mnist/conditional/loss_curves.png",
+      "bytes": 81322
+    },
+    {
+      "path": "full/mnist/conditional/samples_epoch_000.png",
+      "bytes": 79581
+    },
+    {
+      "path": "full/mnist/conditional/samples_epoch_005.png",
+      "bytes": 45592
+    },
+    {
+      "path": "full/mnist/conditional/samples_epoch_010.png",
+      "bytes": 46260
+    },
+    {
+      "path": "full/mnist/conditional/samples_epoch_015.png",
+      "bytes": 45253
+    },
+    {
+      "path": "full/mnist/conditional/samples_epoch_020.png",
+      "bytes": 48955
+    },
+    {
+      "path": "full/mnist/conditional/samples_epoch_025.png",
+      "bytes": 48423
+    },
+    {
+      "path": "full/mnist/conditional/test_metrics.json",
+      "bytes": 331
+    },
+    {
+      "path": "full/mnist/conditional_fm/checkpoint_epoch_010.pt",
+      "bytes": 12452975
+    },
+    {
+      "path": "full/mnist/conditional_fm/checkpoint_epoch_020.pt",
+      "bytes": 12457711
+    },
+    {
+      "path": "full/mnist/conditional_fm/checkpoint_latest.pt",
+      "bytes": 12460772
+    },
+    {
+      "path": "full/mnist/conditional_fm/config.json",
+      "bytes": 402
+    },
+    {
+      "path": "full/mnist/conditional_fm/diversity_diagnostics.json",
+      "bytes": 630
+    },
+    {
+      "path": "full/mnist/conditional_fm/experiment.json",
+      "bytes": 1142
+    },
+    {
+      "path": "full/mnist/conditional_fm/fresh_samples.png",
+      "bytes": 100872
+    },
+    {
+      "path": "full/mnist/conditional_fm/history.json",
+      "bytes": 19271
+    },
+    {
+      "path": "full/mnist/conditional_fm/loss_curves.png",
+      "bytes": 71556
+    },
+    {
+      "path": "full/mnist/conditional_fm/samples_epoch_000.png",
+      "bytes": 79581
+    },
+    {
+      "path": "full/mnist/conditional_fm/samples_epoch_005.png",
+      "bytes": 46017
+    },
+    {
+      "path": "full/mnist/conditional_fm/samples_epoch_010.png",
+      "bytes": 45282
+    },
+    {
+      "path": "full/mnist/conditional_fm/samples_epoch_015.png",
+      "bytes": 46664
+    },
+    {
+      "path": "full/mnist/conditional_fm/samples_epoch_020.png",
+      "bytes": 45696
+    },
+    {
+      "path": "full/mnist/conditional_fm/samples_epoch_025.png",
+      "bytes": 47248
+    },
+    {
+      "path": "full/mnist/conditional_fm/test_metrics.json",
+      "bytes": 331
+    },
+    {
+      "path": "full/mnist/conditional_patch/checkpoint_epoch_010.pt",
+      "bytes": 12378415
+    },
+    {
+      "path": "full/mnist/conditional_patch/checkpoint_epoch_020.pt",
+      "bytes": 12383151
+    },
+    {
+      "path": "full/mnist/conditional_patch/checkpoint_latest.pt",
+      "bytes": 12386212
+    },
+    {
+      "path": "full/mnist/conditional_patch/config.json",
+      "bytes": 400
+    },
+    {
+      "path": "full/mnist/conditional_patch/diversity_diagnostics.json",
+      "bytes": 629
+    },
+    {
+      "path": "full/mnist/conditional_patch/experiment.json",
+      "bytes": 1143
+    },
+    {
+      "path": "full/mnist/conditional_patch/fresh_samples.png",
+      "bytes": 95005
+    },
+    {
+      "path": "full/mnist/conditional_patch/history.json",
+      "bytes": 18826
+    },
+    {
+      "path": "full/mnist/conditional_patch/loss_curves.png",
+      "bytes": 67509
+    },
+    {
+      "path": "full/mnist/conditional_patch/samples_epoch_000.png",
+      "bytes": 79237
+    },
+    {
+      "path": "full/mnist/conditional_patch/samples_epoch_005.png",
+      "bytes": 48629
+    },
+    {
+      "path": "full/mnist/conditional_patch/samples_epoch_010.png",
+      "bytes": 47102
+    },
+    {
+      "path": "full/mnist/conditional_patch/samples_epoch_015.png",
+      "bytes": 45748
+    },
+    {
+      "path": "full/mnist/conditional_patch/samples_epoch_020.png",
+      "bytes": 46879
+    },
+    {
+      "path": "full/mnist/conditional_patch/samples_epoch_025.png",
+      "bytes": 46469
+    },
+    {
+      "path": "full/mnist/conditional_patch/test_metrics.json",
+      "bytes": 331
+    },
+    {
+      "path": "full/mnist/real_training_examples.png",
+      "bytes": 35559
+    },
+    {
+      "path": "full/mnist/vanilla/checkpoint_epoch_010.pt",
+      "bytes": 7008479
+    },
+    {
+      "path": "full/mnist/vanilla/checkpoint_epoch_020.pt",
+      "bytes": 7013215
+    },
+    {
+      "path": "full/mnist/vanilla/checkpoint_latest.pt",
+      "bytes": 7016172
+    },
+    {
+      "path": "full/mnist/vanilla/config.json",
+      "bytes": 402
+    },
+    {
+      "path": "full/mnist/vanilla/diversity_diagnostics.json",
+      "bytes": 204
+    },
+    {
+      "path": "full/mnist/vanilla/experiment.json",
+      "bytes": 1135
+    },
+    {
+      "path": "full/mnist/vanilla/fresh_samples.png",
+      "bytes": 100377
+    },
+    {
+      "path": "full/mnist/vanilla/history.json",
+      "bytes": 18832
+    },
+    {
+      "path": "full/mnist/vanilla/loss_curves.png",
+      "bytes": 72306
+    },
+    {
+      "path": "full/mnist/vanilla/samples_epoch_000.png",
+      "bytes": 79238
+    },
+    {
+      "path": "full/mnist/vanilla/samples_epoch_005.png",
+      "bytes": 51527
+    },
+    {
+      "path": "full/mnist/vanilla/samples_epoch_010.png",
+      "bytes": 47279
+    },
+    {
+      "path": "full/mnist/vanilla/samples_epoch_015.png",
+      "bytes": 49460
+    },
+    {
+      "path": "full/mnist/vanilla/samples_epoch_020.png",
+      "bytes": 45627
+    },
+    {
+      "path": "full/mnist/vanilla/samples_epoch_025.png",
+      "bytes": 46551
+    },
+    {
+      "path": "full/mnist/vanilla/test_metrics.json",
+      "bytes": 334
+    },
+    {
+      "path": "full/restored_samples.png",
+      "bytes": 62544
+    },
+    {
+      "path": "implementation/fast_diagnostics.py",
+      "bytes": 1559
+    },
+    {
+      "path": "implementation/fast_models.py",
+      "bytes": 4475
+    },
+    {
+      "path": "implementation/fast_training.py",
+      "bytes": 18663
+    },
+    {
+      "path": "progressive_cifar10/full/checkpoint_latest.pt",
+      "bytes": 20545331
+    },
+    {
+      "path": "progressive_cifar10/full/checkpoint_stage_04_stabilize.pt",
+      "bytes": 11908615
+    },
+    {
+      "path": "progressive_cifar10/full/checkpoint_stage_08_fade.pt",
+      "bytes": 16722145
+    },
+    {
+      "path": "progressive_cifar10/full/checkpoint_stage_08_stabilize.pt",
+      "bytes": 16882599
+    },
+    {
+      "path": "progressive_cifar10/full/checkpoint_stage_16_fade.pt",
+      "bytes": 18741644
+    },
+    {
+      "path": "progressive_cifar10/full/checkpoint_stage_16_stabilize.pt",
+      "bytes": 19012683
+    },
+    {
+      "path": "progressive_cifar10/full/checkpoint_stage_32_fade.pt",
+      "bytes": 19541367
+    },
+    {
+      "path": "progressive_cifar10/full/checkpoint_stage_32_stabilize.pt",
+      "bytes": 20547951
+    },
+    {
+      "path": "progressive_cifar10/full/config.json",
+      "bytes": 554
+    },
+    {
+      "path": "progressive_cifar10/full/experiment.json",
+      "bytes": 1340
+    },
+    {
+      "path": "progressive_cifar10/full/history.json",
+      "bytes": 3714185
+    },
+    {
+      "path": "progressive_cifar10/full/loss_curves.png",
+      "bytes": 82757
+    },
+    {
+      "path": "progressive_cifar10/full/progress.json",
+      "bytes": 270
+    },
+    {
+      "path": "progressive_cifar10/full/resolution_evolution.png",
+      "bytes": 72823
+    },
+    {
+      "path": "progressive_cifar10/full/restored_samples.png",
+      "bytes": 38445
+    },
+    {
+      "path": "progressive_cifar10/full/schedule.json",
+      "bytes": 1602525
+    },
+    {
+      "path": "progressive_cifar10/full/stage_04_stabilize_end.png",
+      "bytes": 10477
+    },
+    {
+      "path": "progressive_cifar10/full/stage_04_stabilize_start.png",
+      "bytes": 9361
+    },
+    {
+      "path": "progressive_cifar10/full/stage_08_fade_end.png",
+      "bytes": 14206
+    },
+    {
+      "path": "progressive_cifar10/full/stage_08_fade_start.png",
+      "bytes": 8997
+    },
+    {
+      "path": "progressive_cifar10/full/stage_08_stabilize_end.png",
+      "bytes": 14509
+    },
+    {
+      "path": "progressive_cifar10/full/stage_08_stabilize_start.png",
+      "bytes": 13298
+    },
+    {
+      "path": "progressive_cifar10/full/stage_16_fade_end.png",
+      "bytes": 27717
+    },
+    {
+      "path": "progressive_cifar10/full/stage_16_fade_start.png",
+      "bytes": 12939
+    },
+    {
+      "path": "progressive_cifar10/full/stage_16_stabilize_end.png",
+      "bytes": 27852
+    },
+    {
+      "path": "progressive_cifar10/full/stage_16_stabilize_start.png",
+      "bytes": 26624
+    },
+    {
+      "path": "progressive_cifar10/full/stage_32_fade_end.png",
+      "bytes": 70560
+    },
+    {
+      "path": "progressive_cifar10/full/stage_32_fade_start.png",
+      "bytes": 26373
+    },
+    {
+      "path": "progressive_cifar10/full/stage_32_stabilize_end.png",
+      "bytes": 68269
+    },
+    {
+      "path": "progressive_cifar10/full/stage_32_stabilize_start.png",
+      "bytes": 69652
+    },
+    {
+      "path": "progressive_cifar10/full/summary.json",
+      "bytes": 876
+    },
+    {
+      "path": "progressive_cifar10/full/test_metrics.json",
+      "bytes": 378
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "dataset": "Official CIFAR-10, checksum-verified original Python archive",
+  "download_mirror": "https://huggingface.co/datasets/MIT-OL-AI-D/cifar-10-python/resolve/main/cifar-10-python.tar.gz",
+  "archive_md5": "c58f30108f718f92721af3b95e74349a",
+  "seconds": 56.275,
+  "scope": "110 real-data debug updates on a 1024-image training subset; not convergence or perceptual-quality evidence"
+}

@@ -1,0 +1,43 @@
+{
+  "model": {
+    "image_shape": [
+      1,
+      28,
+      28
+    ],
+    "levels": 2,
+    "hidden_channels": 64,
+    "couplings_per_stage": 3,
+    "residual_blocks": 2,
+    "scale_limit": 2.0,
+    "logit_alpha": 1e-05
+  },
+  "training": {
+    "dataset": "mnist",
+    "epochs": 40,
+    "batch_size": 128,
+    "learning_rate": 0.0005,
+    "weight_decay": 1e-06,
+    "gradient_clip": 5.0,
+    "validation_size": 5000,
+    "seed": 42,
+    "num_workers": 0,
+    "sample_every": 5,
+    "sample_count": 64,
+    "eval_dequantization_samples": 1
+  },
+  "synthetic": false,
+  "split_counts": {
+    "train": 55000,
+    "validation": 5000,
+    "test": 10000
+  },
+  "metric": "uniform-dequantization NLL upper bound; nats/image and bits/dimension",
+  "optimization": {
+    "precision": "float32",
+    "gpu_data_cache": true,
+    "torch": "2.14.1+cu130",
+    "device": "cuda:0",
+    "gpu": "NVIDIA L4"
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "homework": "hw03_vae_fast",
+  "profile": "full",
+  "created_utc": "2026-12-11T19:39:32.823559+00:00",
+  "results_directory": "/content/drive/MyDrive/CV-1-results/hw03_vae_fast/20261211T193530_889984Z",
+  "include_checkpoints": true,
+  "python": "3.13.18",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0"
+  },
+  "file_count": 84,
+  "files": [
+    {
+      "path": "beta_comparison.json",
+      "bytes": 3362
+    },
+    {
+      "path": "beta_comparison.png",
+      "bytes": 47832
+    },
+    {
+      "path": "comparison.json",
+      "bytes": 1536
+    },
+    {
+      "path": "comparison.png",
+      "bytes": 50512
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/best.pt",
+      "bytes": 22973073
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/config.json",
+      "bytes": 1100
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/curves.png",
+      "bytes": 96727
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/history.json",
+      "bytes": 7133
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/last.pt",
+      "bytes": 22973073
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/reconstructions.png",
+      "bytes": 36270
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/samples.png",
+      "bytes": 109128
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/samples_binary.png",
+      "bytes": 38962
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/test_metrics.json",
+      "bytes": 344
+    },
+    {
+      "path": "fashion_mnist_flow_vae_beta1/traversals.png",
+      "bytes": 127838
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/best.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/config.json",
+      "bytes": 1100
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/curves.png",
+      "bytes": 109753
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/history.json",
+      "bytes": 7113
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/last.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/reconstructions.png",
+      "bytes": 36332
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/samples.png",
+      "bytes": 113074
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/samples_binary.png",
+      "bytes": 39273
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/test_metrics.json",
+      "bytes": 345
+    },
+    {
+      "path": "fashion_mnist_vae_beta0.5/traversals.png",
+      "bytes": 134073
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/best.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/config.json",
+      "bytes": 1100
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/curves.png",
+      "bytes": 107760
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/history.json",
+      "bytes": 7126
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/last.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/reconstructions.png",
+      "bytes": 36315
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/samples.png",
+      "bytes": 113057
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/samples_binary.png",
+      "bytes": 39741
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/test_metrics.json",
+      "bytes": 337
+    },
+    {
+      "path": "fashion_mnist_vae_beta1/traversals.png",
+      "bytes": 130423
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/best.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/config.json",
+      "bytes": 1100
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/curves.png",
+      "bytes": 105994
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/history.json",
+      "bytes": 7100
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/last.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/reconstructions.png",
+      "bytes": 36667
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/samples.png",
+      "bytes": 111330
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/samples_binary.png",
+      "bytes": 40251
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/test_metrics.json",
+      "bytes": 339
+    },
+    {
+      "path": "fashion_mnist_vae_beta4/traversals.png",
+      "bytes": 125235
+    },
+    {
+      "path": "mnist_flow_vae_beta1/best.pt",
+      "bytes": 22973073
+    },
+    {
+      "path": "mnist_flow_vae_beta1/config.json",
+      "bytes": 1092
+    },
+    {
+      "path": "mnist_flow_vae_beta1/curves.png",
+      "bytes": 96589
+    },
+    {
+      "path": "mnist_flow_vae_beta1/history.json",
+      "bytes": 7109
+    },
+    {
+      "path": "mnist_flow_vae_beta1/last.pt",
+      "bytes": 22973073
+    },
+    {
+      "path": "mnist_flow_vae_beta1/reconstructions.png",
+      "bytes": 33175
+    },
+    {
+      "path": "mnist_flow_vae_beta1/samples.png",
+      "bytes": 89303
+    },
+    {
+      "path": "mnist_flow_vae_beta1/samples_binary.png",
+      "bytes": 30326
+    },
+    {
+      "path": "mnist_flow_vae_beta1/test_metrics.json",
+      "bytes": 343
+    },
+    {
+      "path": "mnist_flow_vae_beta1/traversals.png",
+      "bytes": 109620
+    },
+    {
+      "path": "mnist_vae_beta0.5/best.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "mnist_vae_beta0.5/config.json",
+      "bytes": 1092
+    },
+    {
+      "path": "mnist_vae_beta0.5/curves.png",
+      "bytes": 97658
+    },
+    {
+      "path": "mnist_vae_beta0.5/history.json",
+      "bytes": 7124
+    },
+    {
+      "path": "mnist_vae_beta0.5/last.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "mnist_vae_beta0.5/reconstructions.png",
+      "bytes": 33062
+    },
+    {
+      "path": "mnist_vae_beta0.5/samples.png",
+      "bytes": 91700
+    },
+    {
+      "path": "mnist_vae_beta0.5/samples_binary.png",
+      "bytes": 30411
+    },
+    {
+      "path": "mnist_vae_beta0.5/test_metrics.json",
+      "bytes": 343
+    },
+    {
+      "path": "mnist_vae_beta0.5/traversals.png",
+      "bytes": 118123
+    },
+    {
+      "path": "mnist_vae_beta1/best.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "mnist_vae_beta1/config.json",
+      "bytes": 1092
+    },
+    {
+      "path": "mnist_vae_beta1/curves.png",
+      "bytes": 94966
+    },
+    {
+      "path": "mnist_vae_beta1/history.json",
+      "bytes": 7123
+    },
+    {
+      "path": "mnist_vae_beta1/last.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "mnist_vae_beta1/reconstructions.png",
+      "bytes": 33187
+    },
+    {
+      "path": "mnist_vae_beta1/samples.png",
+      "bytes": 88905
+    },
+    {
+      "path": "mnist_vae_beta1/samples_binary.png",
+      "bytes": 29897
+    },
+    {
+      "path": "mnist_vae_beta1/test_metrics.json",
+      "bytes": 342
+    },
+    {
+      "path": "mnist_vae_beta1/traversals.png",
+      "bytes": 115808
+    },
+    {
+      "path": "mnist_vae_beta4/best.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "mnist_vae_beta4/config.json",
+      "bytes": 1092
+    },
+    {
+      "path": "mnist_vae_beta4/curves.png",
+      "bytes": 92593
+    },
+    {
+      "path": "mnist_vae_beta4/history.json",
+      "bytes": 7126
+    },
+    {
+      "path": "mnist_vae_beta4/last.pt",
+      "bytes": 20278817
+    },
+    {
+      "path": "mnist_vae_beta4/reconstructions.png",
+      "bytes": 33901
+    },
+    {
+      "path": "mnist_vae_beta4/samples.png",
+      "bytes": 93035
+    },
+    {
+      "path": "mnist_vae_beta4/samples_binary.png",
+      "bytes": 31446
+    },
+    {
+      "path": "mnist_vae_beta4/test_metrics.json",
+      "bytes": 348
+    },
+    {
+      "path": "mnist_vae_beta4/traversals.png",
+      "bytes": 111567
+    }
+  ]
+}

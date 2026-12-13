@@ -1,0 +1,11 @@
+{
+  "objective_nats": 98.55074461601257,
+  "negative_elbo_nats": 98.55074461601257,
+  "reconstruction_nll_nats": 73.92826703569415,
+  "kl_nats": 24.62247758426666,
+  "elbo_nats": -98.55074461601257,
+  "negative_elbo_bits_per_pixel": 0.18135034506815823,
+  "examples": 10000,
+  "validation_probe_mean": 0.1302899271249771,
+  "best_epoch": 10
+}

@@ -1,0 +1,12 @@
+{
+  "examples": 256,
+  "reference_examples": 32,
+  "real_score": -0.8999564088881016,
+  "fake_score": -2.558237135410309,
+  "critic_gap": 1.6582807265222073,
+  "raw_generated_mean": -0.09200260788202286,
+  "raw_generated_std": 0.5023882985115051,
+  "out_of_range_fraction": 0.027679443359375,
+  "pairwise_l1": 0.2806793749332428,
+  "nearest_reference_l1": 0.19100522994995117
+}

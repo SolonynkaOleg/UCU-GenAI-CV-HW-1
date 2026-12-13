@@ -1,0 +1,11 @@
+{
+  "examples": 10000,
+  "reference_examples": 64,
+  "real_score": 0.47222070426940915,
+  "fake_score": 0.4588627306938171,
+  "d_loss": 0.683246151638031,
+  "generated_pixel_mean": 0.26422417163848877,
+  "generated_pixel_std": 0.33876049518585205,
+  "pairwise_l1": 0.26726844906806946,
+  "nearest_reference_l1": 0.12330446392297745
+}

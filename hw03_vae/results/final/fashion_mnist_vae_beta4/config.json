@@ -1,0 +1,45 @@
+{
+  "dataset": "fashion_mnist",
+  "model": {
+    "latent_dim": 16,
+    "hidden_dim": 256,
+    "base_channels": 32,
+    "flow_steps": 0,
+    "flow_hidden_dim": 128,
+    "flow_scale_bound": 2.0
+  },
+  "epochs": 10,
+  "batch_size": 256,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0,
+  "beta": 4.0,
+  "seed": 42,
+  "split_seed": 42,
+  "validation_size": 5000,
+  "num_workers": 0,
+  "device": "auto",
+  "evaluation_samples": 1,
+  "evaluation_seed": 2026,
+  "gradient_clip": 10.0,
+  "train_limit": null,
+  "validation_limit": null,
+  "test_limit": null,
+  "run_name": null,
+  "resolved_device": "cuda",
+  "sizes": {
+    "train": 55000,
+    "validation": 5000,
+    "test": 10000
+  },
+  "observation_protocol": "Bernoulli; dynamic train and fixed per-index validation/test binarization",
+  "selection_metric": "validation unweighted negative ELBO",
+  "evaluation": "Monte Carlo ELBO estimate; not exact likelihood or IWAE",
+  "validation_samples": 1,
+  "test_samples": 5,
+  "optimization": {
+    "precision": "float32",
+    "gpu_data_cache": true,
+    "torch": "2.14.1+cu130",
+    "gpu": "Tesla T4"
+  }
+}

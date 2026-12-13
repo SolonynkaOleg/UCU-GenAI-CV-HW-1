@@ -1,0 +1,15 @@
+{
+  "next_index": 10000,
+  "total_updates": 10000,
+  "completed": true,
+  "last_point": {
+    "update": 10000,
+    "stage": 3,
+    "resolution": 32,
+    "phase": "stabilize",
+    "phase_step": 5500,
+    "stage_update": 5999,
+    "alpha": 1.0
+  },
+  "next_point": null
+}

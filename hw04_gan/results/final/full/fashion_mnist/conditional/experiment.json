@@ -1,0 +1,47 @@
+{
+  "profile": "full",
+  "dataset": "fashion_mnist",
+  "variant": "conditional",
+  "data": {
+    "dataset": "fashion_mnist",
+    "batch_size": 256,
+    "seed": 42,
+    "synthetic": false,
+    "validation_size": 5000,
+    "train_limit": null,
+    "test_limit": null,
+    "synthetic_train_size": 64,
+    "synthetic_eval_size": 32,
+    "num_workers": 0,
+    "download": true
+  },
+  "training": {
+    "latent_dim": 96,
+    "hidden_channels": 48,
+    "conditional": true,
+    "patch": false,
+    "feature_matching_weight": 0.0,
+    "epochs": 25,
+    "learning_rate": 0.0002,
+    "beta1": 0.0,
+    "beta2": 0.9,
+    "seed": 42,
+    "num_classes": 10,
+    "max_steps_per_epoch": null,
+    "evaluation_max_batches": null,
+    "evaluation_samples": 64,
+    "fixed_sample_count": 40,
+    "sample_every": 5,
+    "checkpoint_every": 10
+  },
+  "optimization": {
+    "architecture": "fast_v2",
+    "precision": "float32",
+    "tensor_cache": true,
+    "gpu_data_cache": true,
+    "torch": "2.14.1+cu130",
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-40GB"
+  },
+  "quality_status": "Inspect sample quality and diversity; scores are not accuracy/FID/likelihood"
+}

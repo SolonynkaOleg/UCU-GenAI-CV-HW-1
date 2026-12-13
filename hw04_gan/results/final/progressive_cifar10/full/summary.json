@@ -1,0 +1,30 @@
+{
+  "synthetic": false,
+  "profile": "full",
+  "next_index": 10000,
+  "total_updates": 10000,
+  "completed": true,
+  "last_point": {
+    "update": 10000,
+    "stage": 3,
+    "resolution": 32,
+    "phase": "stabilize",
+    "phase_step": 5500,
+    "stage_update": 5999,
+    "alpha": 1.0
+  },
+  "next_point": null,
+  "checkpoint_path": "/content/drive/MyDrive/CV-1-results/hw04_gan_fast/20261211T212618_735027Z/progressive_cifar10/full/checkpoint_latest.pt",
+  "test_metrics": {
+    "examples": 256,
+    "reference_examples": 32,
+    "real_score": -0.8999564088881016,
+    "fake_score": -2.558237135410309,
+    "critic_gap": 1.6582807265222073,
+    "raw_generated_mean": -0.09200260788202286,
+    "raw_generated_std": 0.5023882985115051,
+    "out_of_range_fraction": 0.027679443359375,
+    "pairwise_l1": 0.2806793749332428,
+    "nearest_reference_l1": 0.19100522994995117
+  }
+}

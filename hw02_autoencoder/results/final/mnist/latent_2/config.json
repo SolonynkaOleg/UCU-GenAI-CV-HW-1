@@ -1,0 +1,31 @@
+{
+  "latent_dim": 2,
+  "base_channels": 32,
+  "epochs": 10,
+  "batch_size": 256,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0,
+  "seed": 42,
+  "validation_size": 5000,
+  "num_workers": 0,
+  "limit_train": null,
+  "limit_validation": null,
+  "limit_test": null,
+  "dataset": "mnist",
+  "optimization": {
+    "amp": false,
+    "training_pixel_mean_init": 0.13068506121635437,
+    "initialization": "small output weights and training-mean sigmoid bias",
+    "gpu_data_cache": false,
+    "cudnn_benchmark": false,
+    "validation_precision": "float32",
+    "torch": "2.14.1+cpu",
+    "device": "cpu",
+    "gpu": null
+  },
+  "data_sizes": {
+    "train": 55000,
+    "validation": 5000,
+    "test": 10000
+  }
+}
